@@ -1,0 +1,17 @@
+# Gradle and Kotlin build caches
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio project-local files
+.idea/
+*.iml
+local.properties
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# Local captures and OS files
+captures/
+.DS_Store
